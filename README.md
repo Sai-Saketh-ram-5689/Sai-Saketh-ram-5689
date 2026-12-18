@@ -1,87 +1,77 @@
-<div align="center">
-
 # Sai Saketh Ram
 
-**AI Engineering · Python Backend · LLM Systems**
+**AI Engineer · LLM inference, agentic AI and MCP · Python backend**
+<br><sub>Hyderabad, India · B.Tech CSE (AI), Amrita Vishwa Vidyapeetham, 2026</sub>
 
-I build AI applications in Python, from school workflows that run on MCP tools<br>
-to LLM inference benchmarks on a 4 GiB laptop GPU.
+I'm an AI engineering graduate building agentic AI applications and experimenting with efficient local LLM
+inference. My work focuses on measurable model performance, reliable AI workflows and practical backend systems.
 
-![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-1E40AF?style=flat-square&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-1D4ED8?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1E40AF?style=flat-square&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-1D4ED8?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-1E40AF?style=flat-square&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1E3A8A?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-1E3A8A?style=flat-square&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-1E3A8A?style=flat-square&logo=huggingface&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-334155?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-334155?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-475569?style=flat-square&logo=docker&logoColor=white)
 
-</div>
-
-## Featured projects
+## Flagship projects
 
 ### [LLM Engineering Lab](https://github.com/Sai-Saketh-ram-5689/llm-engineering-lab)
 
-Reproducible experiments for local LLM inference on an RTX 3050 Laptop GPU (4 GiB). I measured GPU memory, latency,
-throughput and answer quality across FP16, INT8 and NF4 configurations of Qwen2.5 models.
+Practical LLM engineering research on a 4 GiB RTX 3050 Laptop GPU. Reproducible benchmarks for FP16, INT8 and NF4
+quantization, KV caching, time to first token, context-length scaling and GPU telemetry on Qwen2.5 models, plus a
+deterministic 50-question quality evaluation. Every chart regenerates from the committed CSVs.
 
 `PyTorch` `Transformers` `bitsandbytes` `pandas` `GitHub Actions`
 
 ### [EduPilot AI](https://github.com/Sai-Saketh-ram-5689/edupilot-ai)
 
-An agentic school assistant. A LangGraph supervisor plans each request and delegates to specialist agents that call
-real MCP tools to create exams, grade answers, analyse results, build practice worksheets and propose remedial classes.
-Bookings, parent messages and final marks run only after a teacher approves them. The demo uses synthetic student data.
+An agentic assistant for school academic operations, built as an assignment. A LangGraph supervisor plans each
+request and hands steps to specialist agents that call 40 tools on 6 MCP servers: question papers, answer
+evaluation, analytics, personalised worksheets and remedial scheduling. Bookings, parent messages and final marks
+run only after a teacher approves them. All student data is synthetic.
 
-`LangGraph` `MCP Python SDK` `FastAPI` `SQLite` `React`
+`LangGraph` `MCP Python SDK` `FastAPI` `React` `SQLite`
 
-## Results
+## Verified results
 
-| Result | Where it comes from |
+| Result | Context |
 | --- | --- |
-| **54.01% less model memory** | LLM Engineering Lab · Qwen2.5-0.5B, FP16 → NF4 with double quantization (949.42 → 436.63 MiB allocated) |
-| **46% → 70% strict accuracy** | LLM Engineering Lab · Qwen2.5-0.5B vs 1.5B, both NF4, on a 50-question custom evaluation |
-| **6 MCP servers · 40 tools** | EduPilot AI · official Python MCP SDK over stdio, serving five teacher workflows |
+| **54.01% less model memory** | Qwen2.5-0.5B, FP16 → NF4 with double quantization: 949.42 → 436.63 MiB allocated |
+| **46% → 70% strict accuracy** | Qwen2.5-0.5B vs 1.5B, both NF4, greedy decoding, 50-question custom test set |
+| **4,096-token prompt in 3.10 GiB** | Qwen2.5-0.5B FP16 peak allocation on the 4 GiB GPU; mean time to first token rose from 73 ms at 128 tokens to 3.1 s at 4,096 |
+| **6 MCP servers · 40 tools** | EduPilot AI, official Python MCP SDK over stdio |
 | **72 + 27 passing tests** | EduPilot AI's offline pytest suite · LLM Engineering Lab's unit tests in CI |
 
-## Experience
+Each number comes from the linked repository's committed results or test runs.
 
-- **Now · AI engineering projects** — Benchmarking local LLMs and building agent workflows with MCP.
-- **Cognizant · SAP Commerce Cloud intern** — Built reusable Angular and TypeScript components with SAP Spartacus and integrated REST APIs.
-- **2026 · Amrita Vishwa Vidyapeetham, Amaravati** — B.Tech in Computer Science and Engineering (AI).
+## More projects
 
-## Achievements
+| Project | What it shows |
+| --- | --- |
+| [Hiver Support Agent](https://github.com/Sai-Saketh-ram-5689/hiver-support-agent) | Intent classification, retrieval-grounded replies and escalation on real Twitter support data, with a 220-example hand-reviewed golden set and candid failure analysis |
+| [GenAR Safety Report Generator](https://github.com/Sai-Saketh-ram-5689/g_sai_saketh_ram_genar_challenge) | Drug-safety (PADER-style) reports where Python computes every number, the LLM only narrates, and a validator checks each figure before human review |
+| [Claim Prediction](https://github.com/Sai-Saketh-ram-5689/claim-prediction) | Leakage-safe feature engineering, baseline-aware model selection and a FastAPI inference service on synthetic healthcare claims |
+| [Indian Traffic Sign Recognition](https://github.com/Sai-Saketh-ram-5689/indian-traffic-sign-recognition) | EfficientNet-B0 classifier for 59 sign classes with a Streamlit app |
+
+## Experience and education
+
+- **AI engineering projects · 2026–present.** Benchmarking local LLMs and building agent workflows with MCP.
+- **Cognizant · SAP Commerce Cloud intern.** Built reusable Angular and TypeScript components with SAP Spartacus and integrated REST APIs.
+- **Amrita Vishwa Vidyapeetham, Amaravati · 2026.** B.Tech in Computer Science and Engineering (AI).
+
+## Achievements and certifications
 
 - Grand Prize Winner, HackX Amrita UI/UX Hackathon
 - IEEE published author
-- Oracle Cloud Infrastructure 2025 Generative AI Professional · Oracle AI Vector Search Professional
+- Oracle Cloud Infrastructure 2025 Generative AI Professional
+- Oracle AI Vector Search Professional
 
-<details>
-<summary><b>More projects</b></summary>
+## Outside the terminal
 
-- [Indian Traffic Sign Recognition](https://github.com/Sai-Saketh-ram-5689/indian-traffic-sign-recognition) — image classification with EfficientNet-B0
-- [RAG Medical Chatbot](https://github.com/Sai-Saketh-ram-5689/RAG_MEDICAL_CHATBOT) — retrieval-augmented chatbot for medical information retrieval
-- [Valura](https://github.com/Sai-Saketh-ram-5689/valura) — multi-agent orchestration and evaluation assignment
-- [Casekaro Java](https://github.com/Sai-Saketh-ram-5689/casekaro-java) — Playwright, Cucumber BDD and JUnit 5 test automation
+I run long distance and cross country: Cross Country Champion and inter-campus 800 m silver medallist. Running taught
+me to work in splits: check the pace, adjust, keep going. I benchmark models the same way.
 
-</details>
+## Contact
 
-## GitHub activity
-
-<a href="https://github.com/Sai-Saketh-ram-5689">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Sai-Saketh-ram-5689&hide_border=true&theme=dark&background=0D111700&ring=3B82F6&fire=3B82F6&currStreakLabel=60A5FA&currStreakNum=F1F5F9&sideNums=F1F5F9&sideLabels=CBD5E1&dates=94A3B8&stroke=30363D">
-    <img alt="GitHub contribution streak: total contributions, current streak and longest streak" width="100%" src="https://streak-stats.demolab.com/?user=Sai-Saketh-ram-5689&hide_border=true&background=FFFFFF00&ring=1D4ED8&fire=1D4ED8&currStreakLabel=1D4ED8&currStreakNum=0F172A&sideNums=0F172A&sideLabels=334155&dates=64748B&stroke=CBD5E1">
-  </picture>
-</a>
-
-## Beyond code
-
-I'm a long-distance runner and cross-country athlete: Cross Country Champion, inter-campus 800 m silver medallist
-and a Wings for Life World Run participant. I also hold the NCC B Certificate.
-
-> Running taught me to race in splits: check the pace, adjust, keep going. I benchmark models the same way.
-
-<sub>split 01 · measure &nbsp;→&nbsp; split 02 · adjust &nbsp;→&nbsp; split 03 · repeat</sub>
-
-## Connect
-
-[Email](mailto:saketh.ram.ginjupalli@gmail.com) · [GitHub repositories](https://github.com/Sai-Saketh-ram-5689?tab=repositories)
+[Email](mailto:saketh.ram.ginjupalli@gmail.com) · [All repositories](https://github.com/Sai-Saketh-ram-5689?tab=repositories)
